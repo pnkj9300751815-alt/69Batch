@@ -5,7 +5,7 @@ import {Page} from '@playwright/test';
 export class global {
    constructor(public page:Page) {
      this.page = page;
-   }
+   } 
     //Test Data
 public url : string = "https://ctcorphyd.com/SureshIT/login.php";
 public username : string = "sureshit";
